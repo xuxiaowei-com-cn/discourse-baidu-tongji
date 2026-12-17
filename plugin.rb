@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 # name: discourse-baidu-tongji
 # about: 百度统计集成插件
 # version: 0.0.1
@@ -25,4 +27,3 @@ register_html_builder('server:before-head-close') do |controller|
     HTML
   end
 end
-
